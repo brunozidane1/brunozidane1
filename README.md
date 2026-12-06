@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hirwa Bruno Zidane</h1>
+<h1 align="center">Hi 👋, I'm HIRWA Bruno Zidane </h1>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
